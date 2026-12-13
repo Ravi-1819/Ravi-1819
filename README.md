@@ -39,9 +39,10 @@
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=Ravi-1819&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://vercel.app)
 
-![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Ravi-1819&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://vercel.app)
+
 
 ---
 
