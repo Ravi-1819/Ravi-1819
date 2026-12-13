@@ -1,74 +1,75 @@
 # Hey, I'm Ravi Kumar Singh 👋
 
-🔧 DevOps Engineer | ☁️ Cloud Enthusiast | 🤖 AI Explorer
+**Fresher DevOps Engineer** | Docker • Jenkins • AWS • Linux
+
+💼 **Open to entry-level DevOps / Cloud Engineer roles (Noida, Gurugram)**
+
+📫 [rs3887484@gmail.com](mailto:rs3887484@gmail.com) · [Docker Hub](https://hub.docker.com/u/ravi1819)
 
 ---
 
 ## 🚀 About Me
+
 - 🎓 MCA Student @ Sikkim Manipal University (2025–2027)
 - 🐳 Working with Docker & Jenkins daily
 - 📚 Currently learning Kubernetes & Terraform
-- 🤖 Exploring AI Agentic workflows
+- 🤖 Exploring AI agentic workflows
 - 📍 Uttar Pradesh, India
-- 💼 Open to Work!
 
 ---
 
 ## 🛠️ Tech Stack
 
-**DevOps:**
+**DevOps & Cloud**
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat)
 
-**Cloud:**
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonaws&logoColor=white)
+**OS, Scripting & Version Control**
 
-**OS & Scripting:**
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat&logo=gnubash&logoColor=white)
-
-**Version Control:**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
----
+**Learning**
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://vercel.app)
-
-![Top Languages](https://vercel.app)
-)
-
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
 
 ---
 
 ## 📁 Featured Projects
 
-🐳 Dockerized Portfolio Website
+### 🐍 Dockerized Flask Web Application with Jenkins CI/CD
 
-- Built using HTML & CSS
-- Containerized using Docker
-- Created custom Docker Image
-- Deployed on AWS EC2
-- Exposed via Port 80
-- Managed using Docker CLI
-- 
-- ### 🐍 Dockerized Flask Web Application
-- Built a Flask-based Web Application with REST API endpoints.
-- Containerized the application using Docker and Docker Compose.
-- Published custom Docker Images to Docker Hub.
-- Deployed and tested the application on AWS EC2.  
-🔧 **Jenkins CI/CD** — Live Application:
-http://43.204.207.188:5000
-Deployed using Jenkins CI/CD pipeline with Docker on AWS EC2 (Elastic IP enabled for stability)
+- Built a Flask web application with REST API endpoints
+- Containerized it using Docker and Docker Compose
+- Published custom images to Docker Hub
+- Deployed on AWS EC2 through a Jenkins CI/CD pipeline (Elastic IP for a stable address)
 
-🏗️ **Terraform AWS** — Infrastructure as Code on AWS — Coming Soon  
+🔗 **Live:** http://43.204.207.188:5000
 
+### 🐳 Dockerized Portfolio Website
+
+- Built a static site with HTML and CSS
+- Created a custom Docker image and managed it with the Docker CLI
+- Deployed on AWS EC2, exposed on port 80
+
+### 🏗️ Terraform on AWS *(Coming Soon)*
+
+- Infrastructure as Code on AWS
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ravi-1819&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ravi-1819&layout=compact)
 ---
 
 ## 📞 Let's Connect!
